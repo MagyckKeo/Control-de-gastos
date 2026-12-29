@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
 }
-
 body{
     background-color: #f0f5fc;
     font-family: Arial, sans-serif;
@@ -55,7 +54,8 @@ header{
 
 .contenido{
     position: relative;
-    height: 92vh;
+    border: black solid;
+    height: 93vh;
     width: 80%;
     display: flex;
     flex-direction: column;
@@ -165,10 +165,11 @@ header{
     .tabla_gestion{
         position: relative;
         width: 99%;
-        height: 75%;
+        height: 78%;
         display: flex;
         flex-direction: row;
         margin: 1vh auto 0px auto;
+        border: black solid 1px;
 
         .tabla{
             width: 48%;
@@ -177,107 +178,6 @@ header{
             border: #d7e2f3 solid 2px;
             margin: auto;
             border-radius: 2em;
-            display: flex;
-            flex-direction: column;
-
-            .titulo{
-                width: 95%;
-                height: 13%;
-                margin: 0.5em auto 0px auto;
-                display: flex;
-                flex-direction: row;
-                
-                div{
-                    width: auto;
-                    color: #526686;
-                
-                    h1{
-                        color: #14264c;
-                        font-size: 27;
-                        font-weight: bold;
-                    }
-                }
-
-                .contador{
-                    background-color: #E8F0FF;
-                    border-radius: 1000px;
-                    height: 50%;
-                    width: 25%;
-                    margin: auto 0.5vw auto auto;
-                    align-content: center;
-                    text-align: center;
-                }
-            }
-            
-            .tabla_scroll{
-                width: 95%;
-                max-height: 80%;
-                overflow-y: auto;
-                box-sizing: border-box;
-                border-radius: 1em;
-                border: #D7E2F3 solid 3px;
-                margin: 1vh auto auto auto;
-                
-                .registros{
-                    width: 100%;
-
-                    .fila{
-                        display: grid;
-                        grid-template-columns: 0.5fr 1.5fr 1fr 1.5fr 1fr;
-                        align-items: center;
-                        text-align: center;
-                    }
-
-                    .encabezado{
-                        background-color: #E8F0FF;
-                        font-weight: bold;
-                        position: sticky;
-                        top: 0;
-                        height: fit-content;
-                    }
-
-                    .cuerpo{
-                        background-color: #fff;
-
-                        .fila{
-                            min-height: 3vh;
-
-                            div{
-                                padding: 0.5em 0;
-                                font-size: medium;
-                            }
-
-                            /* Monto */
-                            div:nth-child(2){
-                                font-weight: bold;
-                            }
-
-                            /* Categoria */
-                            div:nth-child(4){
-                                border-radius: 1000px;
-                                margin: 2px 3px;
-                                width: auto;
-                                background-color: #E8F0FF;
-                                color: #244f9f;
-                                
-                            }
-                        }
-                    }
-
-                    .pie{
-                        background-color: #E8F0FF;
-                        position: sticky;
-                        bottom: 0;
-                        min-height: fit-content;
-                        height: 15%;
-
-                        #total{
-                            grid-column: 2 / -1;
-                            text-align: left;
-                        }
-                    }
-                }
-            }
         }
         
         .grafica_gestion{
