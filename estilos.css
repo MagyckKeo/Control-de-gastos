@@ -75,7 +75,7 @@ header{
             width: 80%;
             height: 100%;
             color: #526686;
-            font-size: 14;
+            font-size: 14px;
             
             h1{
                 color: #14264c;
@@ -155,7 +155,7 @@ header{
                 
                 h1{
                     color: #14264c;
-                    font-size: 27;
+                    font-size: 27px;
                     font-weight: bold;
                 }
             }
@@ -193,7 +193,7 @@ header{
                 
                     h1{
                         color: #14264c;
-                        font-size: 27;
+                        font-size: 27px;
                         font-weight: bold;
                     }
                 }
@@ -286,6 +286,7 @@ header{
             display: flex;
             flex-direction: column;
             margin: auto;
+
             .grafica{
                 position: relative;
                 height: 47%;
@@ -304,6 +305,82 @@ header{
                 border: #d7e2f3 solid 2px;
                 margin: auto;
                 border-radius: 2em;
+                padding: 0.5em;
+
+                h1{
+                    color: #14264c;
+                }
+
+                nav{
+                    width: 99%;
+                    height: 20%;
+                    margin: 0.5em auto auto auto;
+
+                    ul{
+                        list-style: none;
+                        display: flex;
+                        margin: 0 auto;
+                        text-align: center;
+                        align-items: stretch;
+                        width: 99%;
+                        height: 100%;
+                        gap: 0.1em;
+                        padding: 0.25em;
+                        box-sizing: border-box;
+                        border-radius: 1em;
+                        background-color: #eef4ee; 
+                        
+                        li{
+                            list-style: none;
+                            flex: 1;
+                            display: flex;
+                            align-items: stretch;
+                        }
+                    }                    
+
+                    img{
+                        width: 1em;
+                        height: 1em;
+                    }
+
+                    /* Oculta los iconos mientras no tengan imagen */
+                    img[src=""]{
+                        display: none;
+                    }
+                            
+                    a{
+                        text-decoration: none;
+                        color: #526686;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 0.3em;
+                        flex: 1;
+                        background-color: transparent;
+                        transition: 0.3s;
+                        border-radius: 0.75em;
+                    }
+
+                    a.activo{
+                        background-color: #184dce;
+                        transition: 0.3s;
+                        color: #fff;    
+                    }
+                }
+                
+                .contenedor{
+                    height: 80%;
+                    width: 85%;
+                    margin: 0.5em auto;
+
+                    .seccion{
+                        display: none;
+                    }
+
+                    .seccion.visible{
+                        display: block;
+                    }
+                }
             }
         }
     }

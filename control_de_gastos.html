@@ -103,13 +103,35 @@
                     <div class="grafica">
 
                     </div>
-                    <div class="gestion">
+                    <div class="gestion" id="gestor">
+                        <h1>Gestor</h1>
+                        <nav aria-label="Navegacion_entre_modos">
+                            <ul>
+                                <li><a href="#agregar" data-target="agregar" class="activo"><img src="">Agregar</a></li>
+                                <li><a href="#eliminar" data-target="eliminar"><img src="">Eliminar</a></li>
+                                <li><a href="#mostrar" data-target="mostrar"><img src="">Mostrar</a></li>
+                            </ul>
+                        </nav>
 
+                        <div class="contenedor">
+                            <div id="agregar" class="seccion visible">
+                                hello
+                            </div>
+                            <div id="eliminar" class="seccion">
+                                world
+                            </div>
+                            <div id="mostrar" class="seccion">
+                                jeje coñete
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
         <!-- Solo para pruebas: datos aleatorios -->
         <script src="llenado%20rapido.js"></script>
+
+        <!--Script con el funcionamiento de la pagina-->
+        <script src="script.js"></script>
     </body>
 </html>
